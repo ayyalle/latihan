@@ -1,0 +1,4 @@
+nama : Muhammad hanif
+alamat : garut
+jurusan : Bahasa arab
+usia : 19
